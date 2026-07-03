@@ -1,0 +1,15 @@
+{
+  "feature_names": [
+    "fft_peak_gray",
+    "fft_peak_rg",
+    "fft_peak_gb",
+    "hf_energy_ratio",
+    "border_rectangularity",
+    "laplacian_var",
+    "glare_fraction",
+    "sat_mean",
+    "sat_std",
+    "skin_periodicity",
+    "skin_micro_texture"
+  ]
+}
